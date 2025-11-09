@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CornCycle - Pengembangan Sistem Upcycle Bonggol Jagung</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #fffdf8;
+      color: #2e2e2e;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(90deg, #3b7a57, #8b5e3c);
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ffd966;
+    }
+
+    section {
+      padding: 5rem 10%;
+      min-height: 100vh;
+    }
+
+    /* HERO SECTION */
+    #beranda {
+      background: url('https://images.unsplash.com/photo-1600431521340-491eca880813?auto=format&fit=crop&w=1600&q=80') no-repeat center/cover;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    #beranda h2 {
+      font-size: 2.4rem;
+      max-width: 700px;
+      background: rgba(0, 0, 0, 0.4);
+      padding: 1rem;
+      border-radius: 10px;
+      animation: slideUp 1.5s ease;
+    }
+
+    #beranda p {
+      margin-top: 1rem;
+      background: rgba(0, 0, 0, 0.4);
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+    }
+
+    #beranda a {
+      margin-top: 2rem;
+      display: inline-block;
+      padding: 0.8rem 1.6rem;
+      background: #ffd966;
+      color: #3b7a57;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    #beranda a:hover {
+      background: #3b7a57;
+      color: #fff;
+    }
+
+    /* TENTANG */
+    #tentang h2,
+    #proses h2,
+    #produk h2,
+    #tim h2,
+    #kontak h2 {
+      color: #3b7a57;
+      margin-bottom: 1rem;
+      font-size: 2rem;
+    }
+
+    #tentang p {
+      line-height: 1.7;
+      font-size: 1.05rem;
+      color: #444;
+    }
+
+    /* PROSES */
+    #proses .step {
+      margin: 1rem 0;
+      background: #f5f2e9;
+      padding: 1rem;
+      border-left: 5px solid #8b5e3c;
+      border-radius: 8px;
+    }
+
+    /* PRODUK */
+    #produk .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    #produk img {
+      width: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    #produk img:hover {
+      transform: scale(1.05);
+    }
+
+    /* TIM */
+    #tim .anggota {
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin-top: 2rem;
+    }
+
+    .card {
+      background: #f5f2e9;
+      padding: 1rem;
+      border-radius: 10px;
+      flex: 1 1 250px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      background: #ffd966;
+    }
+
+    /* KONTAK */
+    #kontak form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      max-width: 400px;
+    }
+
+    input, textarea {
+      padding: 0.8rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    button {
+      background: #3b7a57;
+      color: white;
+      border: none;
+      padding: 0.8rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #8b5e3c;
+    }
+
+    footer {
+      background: #3b7a57;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CornCycle</h1>
+    <nav>
+      <a href="#beranda">Beranda</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#proses">Proses</a>
+      <a href="#produk">Produk</a>
+      <a href="#tim">Tim</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <section id="beranda">
+    <h2>Pengembangan Sistem Upcycle Bonggol Jagung menjadi Material Komposit Bernilai Guna Berbasis Platform Digital</h2>
+    <p>Mengubah limbah menjadi peluang — inovasi hijau dari Desa Pematang Tahalo, Lampung Timur.</p>
+    <a href="#tentang">Jelajahi</a>
+  </section>
+
+  <section id="tentang">
+    <h2>Tentang Program</h2>
+    <p>
+      <b>CornCycle</b> adalah inisiatif pemberdayaan masyarakat desa untuk mengolah limbah bonggol jagung menjadi material komposit bernilai guna tinggi, seperti meja, kursi, dan rak. 
+      Melalui integrasi teknologi digital, program ini juga mengembangkan platform pemasaran daring yang membantu pelaku lokal menjual produk ramah lingkungan dengan lebih luas dan efisien.
+    </p>
+  </section>
+
+  <section id="proses">
+    <h2>Proses Produksi</h2>
+    <div class="step">1️⃣ Pengumpulan & pembersihan bonggol jagung</div>
+    <div class="step">2️⃣ Pengeringan dan pencacahan menjadi serbuk halus</div>
+    <div class="step">3️⃣ Pencampuran dengan perekat alami ramah lingkungan</div>
+    <div class="step">4️⃣ Pencetakan dan proses pressing</div>
+    <div class="step">5️⃣ Finishing dan pelapisan produk furnitur</div>
+  </section>
+
+  <section id="produk">
+    <h2>Produk Kami</h2>
+    <div class="grid">
+      <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=600&q=80" alt="Meja dari komposit jagung" />
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80" alt="Kursi ramah lingkungan" />
+      <img src="https://images.unsplash.com/photo-1582582494700-7b1a33cbf56d?auto=format&fit=crop&w=600&q=80" alt="Rak hasil daur ulang" />
+    </div>
+  </section>
+
+  <section id="tim">
+    <h2>Tim & Mitra</h2>
+    <div class="anggota">
+      <div class="card"><h3>Mahasiswa</h3><p>Pengembang desain dan riset material.</p></div>
+      <div class="card"><h3>Dosen Pembimbing</h3><p>Penasihat teknis dan pendamping akademik.</p></div>
+      <div class="card"><h3>BUMDes & Komunitas</h3><p>Pelaksana utama produksi dan distribusi.</p></div>
+    </div>
+  </section>
+
+  <section id="kontak">
+    <h2>Hubungi Kami</h2>
+    <form>
+      <input type="text" placeholder="Nama" required />
+      <input type="email" placeholder="Email" required />
+      <textarea placeholder="Pesan Anda" rows="4"></textarea>
+      <button type="submit">Kirim</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2025 CornCycle | Desa Pematang Tahalo, Lampung Timur
+  </footer>
+</body>
+</html>
